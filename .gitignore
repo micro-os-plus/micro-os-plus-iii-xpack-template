@@ -155,3 +155,21 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# added for xPack
+
+.vscode/c_cpp_properties.json
+
+# xpm
+xpacks/
+build*/
+
+/*.tgz
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
+
+# end
