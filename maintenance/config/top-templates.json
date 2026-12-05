@@ -1,7 +1,7 @@
 {
-  "descriptiveName": "µOS++ IIIe XXX",
-  "permalinkName": "micro-os-plus-iii-xxx",
-  "preferredName": "µOS++ IIIe XXX",
+  "descriptiveName": "µOS++ XXX",
+  "permalinkName": "micro-os-plus-xxx-xpack",
+  "preferredName": "µOS++ XXX",
   "skipCiTests": true,
   "skipMeson": true
 }

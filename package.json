@@ -1,5 +1,5 @@
 {
-  "name": "@micro-os-plus/micro-os-plus-iii-xxx",
+  "name": "@micro-os-plus/micro-os-plus-xxx",
   "version": "0.1.0",
   "description": "A source code library with XXX",
   "keywords": [
@@ -15,11 +15,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/micro-os-plus/micro-os-plus-iii-xxx-xpack.git"
+    "url": "git+https://github.com/micro-os-plus/micro-os-plus-xxx-xpack.git"
   },
-  "homepage": "https://micro-os-plus.github.io/micro-os-plus-iii-xxx-xpack/",
+  "homepage": "https://micro-os-plus.github.io/micro-os-plus-xxx-xpack/",
   "bugs": {
-    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-xxx-xpack/issues"
+    "url": "https://github.com/micro-os-plus/micro-os-plus-xxx-xpack/issues"
   },
   "$dependenciesUrls": {
     "del-cli": "https://www.npmjs.com/package/del-cli",
